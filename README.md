@@ -14,11 +14,11 @@ x install ComChan
 
 ## Code insight
 
-Total: **6,475** lines of code across **39** files in the top 5 languages.
+Total: **6,949** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 5,443 | 179 | 727 | 18 |
+| Rust | 5,917 | 202 | 774 | 20 |
 | Svg | 560 | 0 | 0 | 4 |
 | Toml | 254 | 17 | 31 | 9 |
 | Arduino | 108 | 23 | 35 | 7 |
@@ -33,7 +33,7 @@ Total: **6,475** lines of code across **39** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0` (2026-08-26)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **6,475** lines of code across **39** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 43 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 5 · **Commits**: 491
+- **Releases**: 43 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 5 · **Commits**: 505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 30 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 2 | 62 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 2 | 99 |
-| last180d | 2026-06-03 | 10 | 13 | 0 | 12 | 4 | 203 |
-| 360d | 2025-12-05 | 29 | 43 | 0 | 51 | 5 | 343 |
-| last720d | 2024-12-10 | 43 | 43 | 0 | 53 | 5 | 491 |
+| 30d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 43 |
+| last60d | 2026-10-02 | 0 | 1 | 0 | 0 | 2 | 75 |
+| 90d | 2026-09-02 | 0 | 1 | 0 | 0 | 2 | 112 |
+| last180d | 2026-06-04 | 9 | 14 | 0 | 12 | 4 | 216 |
+| 360d | 2025-12-06 | 29 | 44 | 0 | 51 | 5 | 356 |
+| last720d | 2024-12-11 | 43 | 44 | 0 | 53 | 5 | 505 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ComChan lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:59:54Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:28:25Z._
