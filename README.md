@@ -27,13 +27,13 @@ Total: **6,949** lines of code across **41** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/Vaishnav-Sabari-Girish/ComChan>
-- **Homepage**: <https://blog.vaishnavs.is-a.dev/comchan/>
+- **Homepage**: <https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki>
 - **License**: MIT
 
 ## Release
 
-- **Latest**: `v0.15.0` (2026-08-26)
-- **Last commit**: 2026-12-06
+- **Latest**: `v0.16.0` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,33 +42,33 @@ Total: **6,949** lines of code across **41** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 5 · **Commits**: 510
+- **Releases**: 44 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 5 · **Commits**: 519
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 1 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-07 | 0 | 1 | 0 | 0 | 2 | 0 |
-| last180d | 2026-06-09 | 9 | 14 | 0 | 12 | 4 | 0 |
-| 360d | 2025-12-11 | 29 | 44 | 0 | 51 | 5 | 0 |
-| last720d | 2024-12-16 | 43 | 44 | 0 | 53 | 5 | 510 |
+| 30d | 2026-11-08 | 1 | 1 | 0 | 0 | 0 | 46 |
+| last60d | 2026-10-09 | 1 | 1 | 0 | 0 | 2 | 80 |
+| 90d | 2026-09-09 | 1 | 1 | 0 | 0 | 2 | 118 |
+| last180d | 2026-06-11 | 9 | 13 | 0 | 12 | 4 | 183 |
+| 360d | 2025-12-13 | 30 | 44 | 0 | 51 | 5 | 369 |
+| last720d | 2024-12-18 | 44 | 44 | 0 | 53 | 5 | 519 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [comchan-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/comchan-aarch64-unknown-linux-gnu.tar.xz) | 2.0 MiB | `native/linux/arm64/glibc` |
-| [comchan-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
-| [comchan-x86_64-pc-windows-msvc.zip](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/comchan-x86_64-pc-windows-msvc.zip) | 2.4 MiB | `native/win/x64` |
-| [comchan-x86_64-pc-windows-msvc.zip.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/comchan-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
-| [comchan-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/comchan-x86_64-unknown-linux-gnu.tar.xz) | 2.0 MiB | `native/linux/x64/glibc` |
-| [comchan-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
-| [dist-manifest.json](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/dist-manifest.json) | 19.9 KiB | `other` |
-| [sha256.sum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/sha256.sum) | 395 B | `other` |
-| [source.tar.gz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/source.tar.gz) | 8.1 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.15.0/source.tar.gz.sha256) | 81 B | `other` |
+| [comchan-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz) | 2.3 MiB | `native/linux/arm64/glibc` |
+| [comchan-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
+| [comchan-x86_64-pc-windows-msvc.zip](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip) | 2.9 MiB | `native/win/x64` |
+| [comchan-x86_64-pc-windows-msvc.zip.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
+| [comchan-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz) | 2.4 MiB | `native/linux/x64/glibc` |
+| [comchan-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
+| [dist-manifest.json](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/dist-manifest.json) | 19.6 KiB | `other` |
+| [sha256.sum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/sha256.sum) | 395 B | `other` |
+| [source.tar.gz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz) | 8.9 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for ComChan lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:54:01Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:03:00Z._
