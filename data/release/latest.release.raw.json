@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2430676,
       "digest": "sha256:ac5a3474fd593442d2960d36a1348e52f5cd905437464ca2e6e3bbcb443c3d00",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-08T07:33:53Z",
       "updated_at": "2026-12-08T07:33:54Z",
       "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:8c3eeea603708290ab608c06a33b6c833a4b36a85e69125bb3c21d98b089bf5b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-08T07:33:53Z",
       "updated_at": "2026-12-08T07:33:53Z",
       "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2520516,
       "digest": "sha256:a7204908dda287ad93ade1d3aaccdd2aa99295bf927dfc1c6ee661ef0d285802",
-      "download_count": 15,
+      "download_count": 21,
       "created_at": "2026-12-08T07:33:53Z",
       "updated_at": "2026-12-08T07:33:54Z",
       "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:43092e3a7eb2379353aa40df119cbb69f7d0c6643a74992a3aea70b0df3eeebf",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-08T07:33:54Z",
       "updated_at": "2026-12-08T07:33:54Z",
       "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 9318270,
       "digest": "sha256:499a162ac8f2354d9387c5e1b531ecb1c8a20aa9d4db2130f713b3fbd4c72ab2",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-08T07:33:54Z",
       "updated_at": "2026-12-08T07:33:54Z",
       "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz"
