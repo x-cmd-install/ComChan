@@ -33,7 +33,7 @@ Total: **6,949** lines of code across **41** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.16.0` (2026-12-08)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **6,949** lines of code across **41** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 5 · **Commits**: 521
+- **Releases**: 44 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 5 · **Commits**: 522
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 1 | 0 | 0 | 0 | 48 |
-| last60d | 2026-10-11 | 1 | 1 | 0 | 0 | 2 | 82 |
-| 90d | 2026-09-11 | 1 | 1 | 0 | 0 | 2 | 120 |
-| last180d | 2026-06-13 | 8 | 11 | 0 | 10 | 4 | 185 |
-| 360d | 2025-12-15 | 30 | 44 | 0 | 51 | 5 | 371 |
-| last720d | 2024-12-20 | 44 | 44 | 0 | 53 | 5 | 521 |
+| 30d | 2026-11-11 | 1 | 1 | 0 | 0 | 0 | 49 |
+| last60d | 2026-10-12 | 1 | 1 | 0 | 0 | 2 | 83 |
+| 90d | 2026-09-12 | 1 | 1 | 0 | 0 | 2 | 121 |
+| last180d | 2026-06-14 | 7 | 11 | 0 | 10 | 4 | 186 |
+| 360d | 2025-12-16 | 30 | 44 | 0 | 51 | 5 | 372 |
+| last720d | 2024-12-21 | 44 | 44 | 0 | 53 | 5 | 522 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ComChan lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:17:23Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:19:32Z._
