@@ -14,13 +14,13 @@ x install ComChan
 
 ## Code insight
 
-Total: **7,316** lines of code across **42** files in the top 5 languages.
+Total: **7,480** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,261 | 220 | 821 | 21 |
+| Rust | 6,420 | 223 | 834 | 21 |
 | Svg | 560 | 0 | 0 | 4 |
-| Toml | 256 | 16 | 31 | 9 |
+| Toml | 261 | 16 | 31 | 9 |
 | Arduino | 108 | 23 | 35 | 7 |
 | C | 95 | 11 | 26 | 1 |
 
@@ -33,27 +33,27 @@ Total: **7,316** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.16.0` (2026-12-08)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 181 · **Forks**: 16 · **Open issues**: 64 · **Contributors**: 3
+- **Stars**: 181 · **Forks**: 16 · **Open issues**: 65 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 45 · **Open PRs**: 1 · **Closed issues**: 55 · **Open issues**: 9 · **Commits**: 557
+- **Releases**: 44 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 56 · **Open issues**: 9 · **Commits**: 562
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 2 | 1 | 0 | 7 | 45 |
-| last60d | 2026-10-28 | 1 | 2 | 1 | 0 | 7 | 92 |
-| 90d | 2026-09-28 | 1 | 2 | 1 | 1 | 8 | 125 |
-| last180d | 2026-06-30 | 4 | 9 | 1 | 7 | 8 | 195 |
-| 360d | 2026-01-01 | 30 | 45 | 1 | 53 | 9 | 403 |
-| last720d | 2025-01-06 | 44 | 45 | 1 | 55 | 9 | 557 |
+| 30d | 2026-11-28 | 1 | 3 | 0 | 1 | 7 | 49 |
+| last60d | 2026-10-29 | 1 | 3 | 0 | 1 | 7 | 96 |
+| 90d | 2026-09-29 | 1 | 3 | 0 | 2 | 8 | 129 |
+| last180d | 2026-07-01 | 3 | 10 | 0 | 7 | 8 | 199 |
+| 360d | 2026-01-02 | 30 | 46 | 0 | 54 | 9 | 407 |
+| last720d | 2025-01-07 | 44 | 46 | 0 | 56 | 9 | 562 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ComChan lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:08:05Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:31Z._
