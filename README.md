@@ -14,11 +14,11 @@ x install ComChan
 
 ## Code insight
 
-Total: **7,480** lines of code across **42** files in the top 5 languages.
+Total: **7,517** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,420 | 223 | 834 | 21 |
+| Rust | 6,457 | 223 | 839 | 21 |
 | Svg | 560 | 0 | 0 | 4 |
 | Toml | 261 | 16 | 31 | 9 |
 | Arduino | 108 | 23 | 35 | 7 |
@@ -32,43 +32,43 @@ Total: **7,480** lines of code across **42** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.16.0` (2026-12-08)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.17.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 181 · **Forks**: 16 · **Open issues**: 65 · **Contributors**: 3
+- **Stars**: 181 · **Forks**: 16 · **Open issues**: 67 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 56 · **Open issues**: 9 · **Commits**: 562
+- **Releases**: 45 · **Merged PRs**: 47 · **Open PRs**: 0 · **Closed issues**: 57 · **Open issues**: 10 · **Commits**: 567
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 3 | 0 | 1 | 7 | 49 |
-| last60d | 2026-10-29 | 1 | 3 | 0 | 1 | 7 | 96 |
-| 90d | 2026-09-29 | 1 | 3 | 0 | 2 | 8 | 129 |
-| last180d | 2026-07-01 | 3 | 10 | 0 | 7 | 8 | 199 |
-| 360d | 2026-01-02 | 30 | 46 | 0 | 54 | 9 | 407 |
-| last720d | 2025-01-07 | 44 | 46 | 0 | 56 | 9 | 562 |
+| 30d | 2026-11-29 | 2 | 4 | 0 | 2 | 8 | 53 |
+| last60d | 2026-10-30 | 2 | 4 | 0 | 2 | 8 | 100 |
+| 90d | 2026-09-30 | 2 | 4 | 0 | 3 | 9 | 133 |
+| last180d | 2026-07-02 | 4 | 11 | 0 | 8 | 9 | 203 |
+| 360d | 2026-01-03 | 31 | 47 | 0 | 55 | 10 | 411 |
+| last720d | 2025-01-08 | 45 | 47 | 0 | 57 | 10 | 567 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [comchan-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz) | 2.3 MiB | `native/linux/arm64/glibc` |
-| [comchan-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
-| [comchan-x86_64-pc-windows-msvc.zip](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip) | 2.9 MiB | `native/win/x64` |
-| [comchan-x86_64-pc-windows-msvc.zip.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
-| [comchan-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz) | 2.4 MiB | `native/linux/x64/glibc` |
-| [comchan-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
-| [dist-manifest.json](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/dist-manifest.json) | 19.6 KiB | `other` |
-| [sha256.sum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/sha256.sum) | 395 B | `other` |
-| [source.tar.gz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz) | 8.9 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz.sha256) | 81 B | `other` |
+| [comchan-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-aarch64-unknown-linux-gnu.tar.xz) | 2.5 MiB | `native/linux/arm64/glibc` |
+| [comchan-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
+| [comchan-x86_64-pc-windows-msvc.zip](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-pc-windows-msvc.zip) | 3.2 MiB | `native/win/x64` |
+| [comchan-x86_64-pc-windows-msvc.zip.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
+| [comchan-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-unknown-linux-gnu.tar.xz) | 2.6 MiB | `native/linux/x64/glibc` |
+| [comchan-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
+| [dist-manifest.json](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/dist-manifest.json) | 19.6 KiB | `other` |
+| [sha256.sum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/sha256.sum) | 395 B | `other` |
+| [source.tar.gz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/source.tar.gz) | 8.9 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for ComChan lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:03:31Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:58Z._
