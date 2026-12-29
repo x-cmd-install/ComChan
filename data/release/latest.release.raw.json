@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/473364114",
-  "assets_url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/473364114/assets",
-  "upload_url": "https://uploads.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/473364114/assets{?name,label}",
-  "html_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/tag/v0.16.0",
-  "id": 473364114,
+  "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/501871440",
+  "assets_url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/501871440/assets",
+  "upload_url": "https://uploads.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/501871440/assets{?name,label}",
+  "html_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/tag/v0.17.0",
+  "id": 501871440,
   "author": {
     "login": "Vaishnav-Sabari-Girish",
     "id": 88036970,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOPDMxu84cNvaS",
-  "tag_name": "v0.16.0",
-  "target_commitish": "b728692e751923d98badfad7aa1fb42bf128a809",
-  "name": "v0.16.0 - 2026-12-08",
+  "node_id": "RE_kwDOPDMxu84d6fNQ",
+  "tag_name": "v0.17.0",
+  "target_commitish": "7bafa048420b7e79e3fb6cce81f4d9f39ee03a1b",
+  "name": "v0.17.0 - 2026-12-29",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-08T07:27:32Z",
-  "updated_at": "2026-12-08T07:33:56Z",
-  "published_at": "2026-12-08T07:33:56Z",
+  "created_at": "2026-12-29T04:39:25Z",
+  "updated_at": "2026-12-29T04:45:22Z",
+  "published_at": "2026-12-29T04:45:22Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315392",
-      "id": 849315392,
-      "node_id": "RA_kwDOPDMxu84yn4ZA",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850360",
+      "id": 962850360,
+      "node_id": "RA_kwDOPDMxu845Y-44",
       "name": "comchan-aarch64-unknown-linux-gnu.tar.xz",
       "label": "",
       "uploader": {
@@ -65,17 +65,17 @@
       },
       "content_type": "application/x-xz",
       "state": "uploaded",
-      "size": 2430676,
-      "digest": "sha256:ac5a3474fd593442d2960d36a1348e52f5cd905437464ca2e6e3bbcb443c3d00",
-      "download_count": 14,
-      "created_at": "2026-12-08T07:33:53Z",
-      "updated_at": "2026-12-08T07:33:54Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz"
+      "size": 2630788,
+      "digest": "sha256:1bf2c554975961cef10f26267c0321fb2ede15168026ef97b1c4a0933d5ee245",
+      "download_count": 8,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:16Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-aarch64-unknown-linux-gnu.tar.xz"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315384",
-      "id": 849315384,
-      "node_id": "RA_kwDOPDMxu84yn4Y4",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850364",
+      "id": 962850364,
+      "node_id": "RA_kwDOPDMxu845Y-48",
       "name": "comchan-aarch64-unknown-linux-gnu.tar.xz.sha256",
       "label": "",
       "uploader": {
@@ -102,16 +102,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 108,
-      "digest": "sha256:8c3eeea603708290ab608c06a33b6c833a4b36a85e69125bb3c21d98b089bf5b",
-      "download_count": 4,
-      "created_at": "2026-12-08T07:33:53Z",
-      "updated_at": "2026-12-08T07:33:53Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256"
+      "digest": "sha256:b0f7c34b93f7fef0e0706813841db721549d154283755447c8c8fa45adfa35c6",
+      "download_count": 1,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:16Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315385",
-      "id": 849315385,
-      "node_id": "RA_kwDOPDMxu84yn4Y5",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850365",
+      "id": 962850365,
+      "node_id": "RA_kwDOPDMxu845Y-49",
       "name": "comchan-x86_64-pc-windows-msvc.zip",
       "label": "",
       "uploader": {
@@ -137,17 +137,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 3043192,
-      "digest": "sha256:511fb90dd9a5a654e64a9c9e7a964d6a285cd8d4ae24dbbe54aca9b73ea1249c",
-      "download_count": 30,
-      "created_at": "2026-12-08T07:33:53Z",
-      "updated_at": "2026-12-08T07:33:53Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip"
+      "size": 3305372,
+      "digest": "sha256:40c14e93eea0dd68571b663def17be09998d991036cad63e5e639dd61959d340",
+      "download_count": 2,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:21Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-pc-windows-msvc.zip"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315389",
-      "id": 849315389,
-      "node_id": "RA_kwDOPDMxu84yn4Y9",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850359",
+      "id": 962850359,
+      "node_id": "RA_kwDOPDMxu845Y-43",
       "name": "comchan-x86_64-pc-windows-msvc.zip.sha256",
       "label": "",
       "uploader": {
@@ -174,16 +174,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 102,
-      "digest": "sha256:a85033fad361815cdd2ad2ba45c142790b4d100b3ea60962e22dcdc16bfed1e3",
-      "download_count": 5,
-      "created_at": "2026-12-08T07:33:53Z",
-      "updated_at": "2026-12-08T07:33:53Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip.sha256"
+      "digest": "sha256:09b721b7607156fd82646a1204a8dd021252db41c501a7707a1f5f3f6629edd0",
+      "download_count": 1,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:16Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-pc-windows-msvc.zip.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315386",
-      "id": 849315386,
-      "node_id": "RA_kwDOPDMxu84yn4Y6",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850366",
+      "id": 962850366,
+      "node_id": "RA_kwDOPDMxu845Y-4-",
       "name": "comchan-x86_64-unknown-linux-gnu.tar.xz",
       "label": "",
       "uploader": {
@@ -209,17 +209,17 @@
       },
       "content_type": "application/x-xz",
       "state": "uploaded",
-      "size": 2520516,
-      "digest": "sha256:a7204908dda287ad93ade1d3aaccdd2aa99295bf927dfc1c6ee661ef0d285802",
-      "download_count": 77,
-      "created_at": "2026-12-08T07:33:53Z",
-      "updated_at": "2026-12-08T07:33:54Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz"
+      "size": 2722076,
+      "digest": "sha256:bfc1f10f54abbd64671a315faa68a7a2170f32f2eb32f2f9f692f2777e71d4e7",
+      "download_count": 8,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:16Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-unknown-linux-gnu.tar.xz"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315422",
-      "id": 849315422,
-      "node_id": "RA_kwDOPDMxu84yn4Ze",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850413",
+      "id": 962850413,
+      "node_id": "RA_kwDOPDMxu845Y-5t",
       "name": "comchan-x86_64-unknown-linux-gnu.tar.xz.sha256",
       "label": "",
       "uploader": {
@@ -246,16 +246,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 107,
-      "digest": "sha256:43092e3a7eb2379353aa40df119cbb69f7d0c6643a74992a3aea70b0df3eeebf",
-      "download_count": 23,
-      "created_at": "2026-12-08T07:33:54Z",
-      "updated_at": "2026-12-08T07:33:54Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256"
+      "digest": "sha256:f4be636dea2ab137d8481ab2cfe45e126acc5e2744cad2ae97317a7f4ede4715",
+      "download_count": 1,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:17Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315419",
-      "id": 849315419,
-      "node_id": "RA_kwDOPDMxu84yn4Zb",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850420",
+      "id": 962850420,
+      "node_id": "RA_kwDOPDMxu845Y-50",
       "name": "dist-manifest.json",
       "label": "",
       "uploader": {
@@ -281,17 +281,17 @@
       },
       "content_type": "application/json",
       "state": "uploaded",
-      "size": 20121,
-      "digest": "sha256:78b1d3c5ec7b399e6628563adb19dba611a01c327132100fc80b29d158557f98",
-      "download_count": 2,
-      "created_at": "2026-12-08T07:33:54Z",
-      "updated_at": "2026-12-08T07:33:54Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/dist-manifest.json"
+      "size": 20099,
+      "digest": "sha256:17651f8cee3a070bdde400ffb70375b189be1753dd9182007bed1ff388e9b6fc",
+      "download_count": 1,
+      "created_at": "2026-12-29T04:45:16Z",
+      "updated_at": "2026-12-29T04:45:17Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/dist-manifest.json"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315427",
-      "id": 849315427,
-      "node_id": "RA_kwDOPDMxu84yn4Zj",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850435",
+      "id": 962850435,
+      "node_id": "RA_kwDOPDMxu845Y-6D",
       "name": "sha256.sum",
       "label": "",
       "uploader": {
@@ -318,16 +318,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 395,
-      "digest": "sha256:af4e2b2a5b443e7fdaa1ee75eb0a1b265fda532f7755fd0e47c5f62bcdb2e17d",
+      "digest": "sha256:a1e284ba0cf876dd855c0f66b6d26497f30e5899295317a30b5030ba376c4af9",
       "download_count": 1,
-      "created_at": "2026-12-08T07:33:54Z",
-      "updated_at": "2026-12-08T07:33:54Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/sha256.sum"
+      "created_at": "2026-12-29T04:45:17Z",
+      "updated_at": "2026-12-29T04:45:17Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/sha256.sum"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315431",
-      "id": 849315431,
-      "node_id": "RA_kwDOPDMxu84yn4Zn",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850445",
+      "id": 962850445,
+      "node_id": "RA_kwDOPDMxu845Y-6N",
       "name": "source.tar.gz",
       "label": "",
       "uploader": {
@@ -353,17 +353,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 9318270,
-      "digest": "sha256:499a162ac8f2354d9387c5e1b531ecb1c8a20aa9d4db2130f713b3fbd4c72ab2",
-      "download_count": 9,
-      "created_at": "2026-12-08T07:33:54Z",
-      "updated_at": "2026-12-08T07:33:54Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz"
+      "size": 9330352,
+      "digest": "sha256:de2e640cb9b4f7c8c72cc5c9c36c2bbd13513a2edb21d08c0a1b87a1b1ca194b",
+      "download_count": 1,
+      "created_at": "2026-12-29T04:45:17Z",
+      "updated_at": "2026-12-29T04:45:19Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/source.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/849315463",
-      "id": 849315463,
-      "node_id": "RA_kwDOPDMxu84yn4aH",
+      "url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/releases/assets/962850450",
+      "id": 962850450,
+      "node_id": "RA_kwDOPDMxu845Y-6S",
       "name": "source.tar.gz.sha256",
       "label": "",
       "uploader": {
@@ -390,14 +390,14 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 81,
-      "digest": "sha256:b4fec7298286b4e9f0c628c5b03f1cb9722bddfa4bbdecb9f2c6e8112a64b1b2",
-      "download_count": 8,
-      "created_at": "2026-12-08T07:33:54Z",
-      "updated_at": "2026-12-08T07:33:55Z",
-      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/source.tar.gz.sha256"
+      "digest": "sha256:6a5447e151d9a66c4c70ca99c706a0693bff7edbbafdd32a4f53fb4205b27e45",
+      "download_count": 1,
+      "created_at": "2026-12-29T04:45:17Z",
+      "updated_at": "2026-12-29T04:45:17Z",
+      "browser_download_url": "https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/source.tar.gz.sha256"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/tarball/v0.16.0",
-  "zipball_url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/zipball/v0.16.0",
-  "body": "## Release Notes\n\n### :rocket: New features\n\n- **(rhai_scripting)** Add RHAI scripting capabilities\n\n- **(monitor)** Add scrollable TUI mode with search via --tui\n\n\n\n\n\n\n### :bug: Bug fixes\n\n- **(export,tui)** Recover CSV headers on resume and fix strip_ansi\n\n- **(tui,export)** Harden ANSI stripping and CSV export paths\n\n- **(tui)** Harden TUI monitor parity with classic monitor\n\n- **(star-history)** Star-history CI added\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n### :art: Styling\n\n- **(lint)** Lint warnings\n\n## Download comchan 0.16.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [comchan-x86_64-pc-windows-msvc.zip](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-pc-windows-msvc.zip.sha256) |\n| [comchan-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [comchan-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.16.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"
+  "tarball_url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/tarball/v0.17.0",
+  "zipball_url": "https://api.github.com/repos/Vaishnav-Sabari-Girish/ComChan/zipball/v0.17.0",
+  "body": "## Release Notes\n\n### :rocket: New features\n\n- **(export)** Export to png/jpeg/webp\n\n- **(lua)** Add lua scripting support\n\n\n\n\n\n\n### :bug: Bug fixes\n\n- **(3d_mutation)** Fix 3D mutation when pausing\n\n- **(view)** Pause only the view and not the background file logging\n\n- **(result)** Fix result discarding of `write_with_encoder`\n\n- **(scripting)** Reject non-finite telemetry values, keep truncated errors distinct\n\n- **(scripting)** Bound Lua script output and harden telemetry example\n\n## Download comchan 0.17.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [comchan-x86_64-pc-windows-msvc.zip](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-pc-windows-msvc.zip.sha256) |\n| [comchan-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [comchan-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/Vaishnav-Sabari-Girish/ComChan/releases/download/v0.17.0/comchan-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n\n\n"
 }
