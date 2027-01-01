@@ -14,13 +14,13 @@ x install ComChan
 
 ## Code insight
 
-Total: **7,702** lines of code across **42** files in the top 5 languages.
+Total: **7,967** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,642 | 230 | 855 | 21 |
+| Rust | 6,890 | 242 | 878 | 21 |
 | Svg | 560 | 0 | 0 | 4 |
-| Toml | 261 | 16 | 31 | 9 |
+| Toml | 262 | 16 | 31 | 9 |
 | Arduino | 108 | 23 | 35 | 7 |
 | C | 95 | 11 | 26 | 1 |
 
@@ -33,7 +33,7 @@ Total: **7,702** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.17.0` (2026-12-29)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **7,702** lines of code across **42** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 48 · **Open PRs**: 0 · **Closed issues**: 58 · **Open issues**: 11 · **Commits**: 578
+- **Releases**: 45 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 59 · **Open issues**: 10 · **Commits**: 585
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 4 | 0 | 3 | 9 | 63 |
-| last60d | 2026-11-01 | 2 | 5 | 0 | 3 | 9 | 110 |
-| 90d | 2026-10-02 | 2 | 5 | 0 | 4 | 10 | 143 |
-| last180d | 2026-07-04 | 4 | 12 | 0 | 9 | 10 | 213 |
-| 360d | 2026-01-05 | 31 | 48 | 0 | 56 | 11 | 421 |
-| last720d | 2025-01-10 | 45 | 48 | 0 | 58 | 11 | 578 |
+| 30d | 2026-12-02 | 2 | 5 | 0 | 4 | 8 | 69 |
+| last60d | 2026-11-02 | 2 | 6 | 0 | 4 | 8 | 116 |
+| 90d | 2026-10-03 | 2 | 6 | 0 | 5 | 9 | 149 |
+| last180d | 2026-07-05 | 4 | 13 | 0 | 10 | 9 | 219 |
+| 360d | 2026-01-06 | 31 | 49 | 0 | 57 | 10 | 427 |
+| last720d | 2025-01-11 | 45 | 49 | 0 | 59 | 10 | 585 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for ComChan lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:39Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:20:57Z._
