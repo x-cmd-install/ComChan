@@ -1,0 +1,147 @@
+about:
+  description: "A Blazingly Fast Minimal Serial Monitor with serial plottter TUI and more"
+  license: MIT
+  homepage: https://github.com/Vaishnav-Sabari-Girish/ComChan/wiki
+  head: bfa1267
+  archived: false
+  latestVersion: "v0.17.0"
+  latestRelease: "v0.17.0"
+  latestPrerelease: "v0.5.0-rc1"
+  collectedAt: 2027-01-02T06:51:17Z
+timeline:
+  created: 2025-06-28
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-29
+  lastRelease: 2026-12-29
+  lastPrerelease: 2026-05-17
+popularity:
+  star: 183
+  watcher: 2
+  fork: 16
+  release: 45
+  contributor: 3
+  pullRequest: 60
+  issue: 69
+language:
+  Rust: 302541
+  Shell: 1927
+  Standard ML: 64
+totalBytes: 304532
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 6
+    openPR: 0
+    closedIssue: 5
+    openIssue: 7
+    commit: 73
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 7
+    openPR: 0
+    closedIssue: 5
+    openIssue: 7
+    commit: 120
+  last90d:
+    since: 2026-10-04
+    release: 2
+    mergedPR: 7
+    openPR: 0
+    closedIssue: 6
+    openIssue: 8
+    commit: 153
+  last180d:
+    since: 2026-07-06
+    release: 4
+    mergedPR: 11
+    openPR: 0
+    closedIssue: 11
+    openIssue: 8
+    commit: 223
+  last360d:
+    since: 2026-01-07
+    release: 31
+    mergedPR: 50
+    openPR: 0
+    closedIssue: 58
+    openIssue: 9
+    commit: 431
+  last720d:
+    since: 2025-01-12
+    release: 45
+    mergedPR: 50
+    openPR: 0
+    closedIssue: 60
+    openIssue: 9
+    commit: 590
+total:
+  release: 45
+  mergedPR: 50
+  openPR: 0
+  closedIssue: 60
+  openIssue: 9
+  commit: 590
+---
+path: /home/runner/.x-repo/github.com/Vaishnav-Sabari-Girish/ComChan
+collectedAt: 2027-01-02T06:51:19Z
+loc:
+  Rust:
+    code: 7036
+    comments: 244
+    blanks: 898
+    files: 21
+  Svg:
+    code: 560
+    comments: 0
+    blanks: 0
+    files: 4
+  Toml:
+    code: 262
+    comments: 16
+    blanks: 31
+    files: 9
+  Arduino:
+    code: 108
+    comments: 23
+    blanks: 35
+    files: 7
+  C:
+    code: 95
+    comments: 11
+    blanks: 26
+    files: 1
+  Lua:
+    code: 37
+    comments: 15
+    blanks: 9
+    files: 2
+  Bitbake:
+    code: 8
+    comments: 7
+    blanks: 4
+    files: 1
+  CMake:
+    code: 5
+    comments: 2
+    blanks: 4
+    files: 1
+  Yaml:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 542
+    blanks: 1158
+    files: 4
+total:
+  code: 8187
+  comments: 999
+  blanks: 2188
+  files: 52
+---
+
+---
